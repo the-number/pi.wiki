@@ -8,6 +8,10 @@ With this
 And use a serial console on the Pi.
 [[https://github.com/isometimes/rpi4-osdev/tree/master/part3-helloworld]]
 
+** The Serial
+
+[[https://learn.sparkfun.com/tutorials/serial-communication/all]]
+
 ** The Operating System of this Pi
 
 Another, maybe.
