@@ -1,0 +1,6 @@
+* Before the Boot Completes
+
+** Seeing early messages from the machine
+
+With this
+[[https://www.amazon.co.uk/gp/product/B01N4X3BJB/ref=ppx_yo_dt_b_asin_title_o00_s00][USB to TTL Serial Adapter]]
