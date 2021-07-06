@@ -3,3 +3,7 @@
 [[https://www.raspberrypi.org/documentation/hardware/][Hardware]]
 
 [[https://www.raspberrypi.org/documentation/hardware/raspberrypi/schematics/rpi_SCH_ZeroW_1p1_reduced.pdf][Schematic of a Raspberry Pi Zero W]]
+
+** Datasheet Errara
+
+[[https://elinux.org/BCM2835_datasheet_errata][BCM2835 Datasheet Errata]]
