@@ -5,3 +5,9 @@
 ** Battery Backup Power
 
 [[https://raspberrypi.stackexchange.com/questions/1360/how-do-i-build-a-ups-like-battery-backup-system][A suggestion on Raspberry Pi Stack Exchange]]
+
+** Pi Zero W
+
+| Raspberry Pi Zero W/WH | 1.2A | Limited by PSU, board, and connector ratings only.| 150mA |
+
+[[https://www.raspberrypi.org/documentation/hardware/raspberrypi/power/README.md][(copied from …../power/README)]]
