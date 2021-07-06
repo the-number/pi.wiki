@@ -9,7 +9,9 @@ And use a serial console on the Pi.
 [[https://github.com/isometimes/rpi4-osdev/tree/master/part3-helloworld]]
 
 And, maybe, another breakout thing
-[[https://www.ebay.co.uk/itm/293111719405?chn=ps&norover=1&mkevt=1&mkrid=7101533165274578&mkcid=2&itemid=293111719405&targetid=4585169652812020&device=c&mktype=&googleloc=&poi=&campaignid=412354547&mkgroupid=1305120599331881&rlsatarget=pla-4585169652812020&abcId=9300541&merchantid=87779&msclkid=d6de07f9889e12396d8a671d6b98c802]]
+[[https://www.ebay.co.uk/itm/293111719405?chn=ps&norover=1&mkevt=1&mkrid=7101533165274578&mkcid=2&itemid=293111719405&targetid=4585169652812020&device=c&mktype=&googleloc=&poi=&campaignid=412354547&mkgroupid=1305120599331881&rlsatarget=pla-4585169652812020&abcId=9300541&merchantid=87779&msclkid=d6de07f9889e12396d8a671d6b98c802][USB Bridge]]
+
+[[https://www.silabs.com/interface/usb-bridges][Silabs. USB Bridges]]
 
 ** The Serial
 
