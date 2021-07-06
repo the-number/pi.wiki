@@ -8,6 +8,8 @@
 
 ** Pi Zero W
 
+| Product | Recommended PSU current capacity | Maximum total USB peripheral current draw | Typical bare-board active current consumption |
+|-|-|-|-|
 | Raspberry Pi Zero W/WH | 1.2A | Limited by PSU, board, and connector ratings only.| 150mA |
 
 [[https://www.raspberrypi.org/documentation/hardware/raspberrypi/power/README.md][(copied from …../power/README)]]
