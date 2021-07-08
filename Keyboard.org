@@ -4,7 +4,7 @@ Here, our PC interfaces with them humanoids via a Rapoo 8100M keyboard and mouse
 
 | Press | Effect |
 |-|
-| <Fn>-<*1> | the keyboard send to the paired device on channel one |
-| <Fn>-<*2> | |
-| <Fn>-<*1> | |
+| <Fn>-<*1> | the keyboard sends to the paired device on channel one |
+| <Fn>-<*2> | channel two |
+| <Fn>-<*1> | channel three |
 | <Fn>-<2.4G> | the keyboard becomes a USB keyboard |
