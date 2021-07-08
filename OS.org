@@ -1,3 +1,8 @@
 * OS
 
 [[http://distro.ibiblio.org/tinycorelinux/3.x/tcz/][Tiny Core Linux]]
+
+
+** Pi Projects
+
+[[https://www.novaspirit.com/2018/01/09/tiny-core-raspberry-pi-zero-w-install/][Tiny Core Raspberry Pi Zero W I stall (Project)]]
