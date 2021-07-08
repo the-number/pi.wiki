@@ -5,4 +5,9 @@
 
 ** Pi Projects
 
+*** Raspberry Pi (official OS)
+
+[[https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up][Setting up the Raspberry Pi with its Operating System%]]
+
+*** Tiny Core
 [[https://www.novaspirit.com/2018/01/09/tiny-core-raspberry-pi-zero-w-install/][Tiny Core Raspberry Pi Zero W I stall (Project)]]
