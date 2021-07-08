@@ -8,3 +8,5 @@ Here, our PC interfaces with them humanoids via a Rapoo 8100M keyboard and mouse
 | <Fn>-<*2> | channel two |
 | <Fn>-<*3> | channel three |
 | <Fn>-<2.4G> | the keyboard becomes a USB keyboard |
+
+[[https://www.rapoo-eu.com/support/desktop-sets-support/8100m-support/][8100m support]]
