@@ -11,5 +11,10 @@
 
 [[https://www.raspberrypi.org/documentation/installation/installing-images/README.md][Installing images on an SD card]]
 
+*** Raspberry Pi official downloads of Operating Systems
+
+[[https://www.raspberrypi.org/software/operating-systems/][Raspberry Pi supported operating systems]]
+
+
 *** Tiny Core
 [[https://www.novaspirit.com/2018/01/09/tiny-core-raspberry-pi-zero-w-install/][Tiny Core Raspberry Pi Zero W I stall (Project)]]
