@@ -1,5 +1,3 @@
 * OS
 
-
-
-[http://distro.ibiblio.org/tinycorelinux/3.x/tcz/][Tiny Core Linux]]
+[[http://distro.ibiblio.org/tinycorelinux/3.x/tcz/][Tiny Core Linux]]
