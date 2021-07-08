@@ -9,5 +9,7 @@
 
 [[https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up][Setting up the Raspberry Pi with its Operating System%]]
 
+[[https://www.raspberrypi.org/documentation/installation/installing-images/README.md][Installing images on an SD card]]
+
 *** Tiny Core
 [[https://www.novaspirit.com/2018/01/09/tiny-core-raspberry-pi-zero-w-install/][Tiny Core Raspberry Pi Zero W I stall (Project)]]
